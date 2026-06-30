@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product | MhizHumbleLuxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">Mhiz Humble Luxury</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="blog.html">Journal</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" type="button" id="themeToggle">☾</button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">👜</a>
+          <button class="icon-btn menu-toggle" type="button" aria-label="Toggle menu">☰</button>
+        </div>
+      </header>
+
+      <main class="page-shell product-detail">
+        <section class="product-showcase reveal">
+          <img src="images/hgftyu.jpeg" alt="Velvet Empress Gown" />
+          <div class="product-summary">
+            <p class="eyebrow">Signature Collection</p>
+            <h1>Velvet Empress Gown</h1>
+            <p class="price">$1,980</p>
+            <p>A sculptural evening silhouette with velvet texture, satin lining, and a graceful draped finish for elevated evenings.</p>
+            <div class="detail-stack">
+              <label>Size<select><option>XS</option><option>S</option><option>M</option><option>L</option></select></label>
+              <label>Color<select><option>Black</option><option>Emerald</option><option>Champagne</option></select></label>
+              <label>Quantity<input type="number" value="1" min="1" /></label>
+            </div>
+            <div class="hero-actions"><a class="button primary" href="cart.html">Add to Cart</a><a class="button secondary" href="checkout.html">Buy Now</a></div>
+            <div class="tabs">
+              <button class="tab active" type="button">Description</button>
+              <button class="tab" type="button">Size Guide</button>
+              <button class="tab" type="button">Reviews</button>
+              <button class="tab" type="button">Shipping</button>
+            </div>
+            <div class="tab-panel">Crafted in rich velvet with a feather-light satin lining and hand-finished draping.</div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

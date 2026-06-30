@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | MhizHumbleLuxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">MhizHumbleLuxury</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="blog.html">Journal</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" type="button" id="themeToggle">☾</button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">👜</a>
+          <button class="icon-btn menu-toggle" type="button" aria-label="Toggle menu">☰</button>
+        </div>
+      </header>
+      <main class="page-shell checkout-shell">
+        <section class="card reveal">
+          <h1>Checkout</h1>
+          <div class="steps">
+            <span class="step active">Shipping</span>
+            <span class="step">Delivery</span>
+            <span class="step">Payment</span>
+            <span class="step">Review</span>
+            <span class="step">Confirm</span>
+          </div>
+          <form class="checkout-form">
+            <label>Full Name<input type="text" placeholder="Your name" /></label>
+            <label>Address<input type="text" placeholder="Street address" /></label>
+            <label>City<input type="text" placeholder="City" /></label>
+            <label>Country<input type="text" placeholder="Country" /></label>
+            <div class="payment-icons"><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span></div>
+            <button class="button primary" type="submit">Continue</button>
+          </form>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

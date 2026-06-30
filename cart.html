@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | MhizHumbleLuxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">MhizHumbleLuxury</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="blog.html">Journal</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" type="button" id="themeToggle">☾</button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">👜</a>
+          <button class="icon-btn menu-toggle" type="button" aria-label="Toggle menu">☰</button>
+        </div>
+      </header>
+
+      <main class="page-shell cart-layout">
+        <section class="reveal">
+          <h1>Your Cart</h1>
+          <article class="card cart-item"><img src="images/dygd.jpeg" /><div><h3>Golden Hour Bag</h3><p>$1,540</p></div><div><button>-</button><span>1</span><button>+</button></div></article>
+          <article class="card cart-item"><img src="images/fashion.jpeg" alt="Heels" /><div><h3>Prima Heels</h3><p>$890</p></div><div><button>-</button><span>1</span><button>+</button></div></article>
+        </section>
+        <aside class="card summary-card reveal">
+          <h2>Order Summary</h2>
+          <label>Coupon<input type="text" placeholder="Enter code" /></label>
+          <label>Shipping<input type="text" placeholder="ZIP / City" /></label>
+          <p>Subtotal: $2,430</p>
+          <p>Shipping: $120</p>
+          <p>Total: $2,550</p>
+          <a class="button primary" href="checkout.html">Proceed to Checkout</a>
+        </aside>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
